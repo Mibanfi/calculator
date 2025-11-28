@@ -1,0 +1,1 @@
+A simple calculator I programmed in GO (golang). It builds a binary tree by parsing the input expression, and then simplifies the expression using that binary tree.
